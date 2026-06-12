@@ -14,7 +14,7 @@ return new class extends Migration
             $table->string('po_number')->unique();
 
             $table->foreignId('pr_id')
-                  ->constrained('purchase_requisitions');
+                ->constrained('purchase_requisitions');
 
             $table->string('supplier_name');
 

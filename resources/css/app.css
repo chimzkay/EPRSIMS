@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.ewams-content .bg-white {
+    background-color: rgb(243 244 246);
+}
+
+[x-cloak] {
+    display: none !important;
+}

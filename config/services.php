@@ -31,4 +31,20 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'routing' => [
+        'geocoder_url' => env(
+            'ROUTING_GEOCODER_URL',
+            'https://nominatim.openstreetmap.org'
+        ),
+        'router_url' => env(
+            'ROUTING_API_URL',
+            'https://router.project-osrm.org'
+        ),
+        'user_agent' => env(
+            'ROUTING_USER_AGENT',
+            'EWAMS-Zimba-Town-Council/1.0'
+        ),
+        'cache_days' => (int) env('ROUTING_CACHE_DAYS', 365),
+    ],
+
 ];

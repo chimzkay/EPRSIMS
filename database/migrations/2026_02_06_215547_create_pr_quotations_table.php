@@ -12,8 +12,8 @@ return new class extends Migration
             $table->id();
 
             $table->foreignId('pr_id')
-                  ->constrained('purchase_requisitions')
-                  ->cascadeOnDelete();
+                ->constrained('purchase_requisitions')
+                ->cascadeOnDelete();
 
             $table->string('supplier_name');
             $table->decimal('quoted_amount', 14, 2)->nullable();

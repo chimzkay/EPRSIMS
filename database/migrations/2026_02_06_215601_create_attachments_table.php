@@ -17,11 +17,20 @@ return new class extends Migration
             $table->string('file_name');
             $table->string('file_path');
 
+            $table->string('file_type')->nullable();
+            $table->bigInteger('file_size')->nullable();
+
             $table->unsignedBigInteger('uploaded_by')->nullable();
 
             $table->boolean('is_mandatory')->default(false);
 
             $table->timestamps();
+
+            // Optional foreign key to users table
+            $table->foreign('uploaded_by')
+                ->references('id')
+                ->on('users')
+                ->nullOnDelete();
         });
     }
 

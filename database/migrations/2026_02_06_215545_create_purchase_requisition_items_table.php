@@ -16,8 +16,8 @@ return new class extends Migration
 
             // Foreign key to purchase requisitions table
             $table->foreignId('pr_id')
-                  ->constrained('purchase_requisitions')
-                  ->cascadeOnDelete();
+                ->constrained('purchase_requisitions')
+                ->cascadeOnDelete();
 
             // Item details
             $table->text('item_description');

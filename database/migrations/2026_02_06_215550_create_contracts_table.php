@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
 
             $table->foreignId('pr_id')
-                  ->constrained('purchase_requisitions');
+                ->constrained('purchase_requisitions');
 
             $table->string('contract_number')->nullable();
             $table->string('supplier_name')->nullable();

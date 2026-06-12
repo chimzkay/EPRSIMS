@@ -12,7 +12,7 @@ return new class extends Migration
             $table->id();
 
             $table->foreignId('po_id')
-                  ->constrained('purchase_orders');
+                ->constrained('purchase_orders');
 
             $table->string('grn_number')->unique()->nullable();
 

@@ -12,6 +12,8 @@ class VerifyCsrfToken extends Middleware
      * @var array<int, string>
      */
     protected $except = [
-        //
+        // Logout must remain available when the user's session has already
+        // expired; the only possible cross-site effect is ending that session.
+        'logout',
     ];
 }
